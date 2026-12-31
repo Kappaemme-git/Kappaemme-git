@@ -9,27 +9,38 @@
   <a href="mailto:misterokappa12@gmail.com">Contact</a>
 </p>
 
-## Currently building: Subtracker
+## Tiko for iPhone
 
-Subtracker is a native iOS app for keeping track of subscriptions: how much you spend, what renews next, and where your money goes.
+I built **Tiko** to keep track of recurring costs. The water rises as payments go through, the calendar shows what renews next, and a savings simulator lets you try cutting a few services before you decide.
+
+**[Explore all five screens](https://www.kappaemme.dev/tiko/)** · [Try the interactive website](https://hitiko.online/en/) · [Sito in italiano](https://hitiko.online/)
 
 <p align="center">
-  <img src="subtracker/home.png" alt="Subtracker home screen with monthly spending and upcoming renewals" width="30%">
-  <img src="subtracker/calendar.png" alt="Subtracker spiral calendar with a logo on each renewal day" width="30%">
-  <img src="subtracker/statistics.png" alt="Subtracker statistics with budget and tips" width="30%">
+  <a href="tiko/01-abbonamenti.webp"><img src="tiko/01-abbonamenti.webp" alt="Monthly spending and upcoming payments" width="32%"></a>
+  <a href="tiko/03-calendario.webp"><img src="tiko/03-calendario.webp" alt="Calendar with subscription renewals in January" width="32%"></a>
+  <a href="tiko/04-statistiche.webp"><img src="tiko/04-statistiche.webp" alt="Spending over time and bubbles sized by cost" width="32%"></a>
 </p>
-<p align="center"><sub>Screenshots use sample data.</sub></p>
 
-- **Spending at a glance** — monthly and yearly totals in the currency you choose.
-- **A spiral wall calendar** — every renewal on its day, with pages that curl as you change month.
-- **Statistics and tips** — categories, forecasts, a budget, and a savings simulator.
-- **An optional AI assistant** — describe a subscription in plain words and confirm before anything is saved.
+<details>
+<summary>See savings and price history</summary>
 
-Built with Swift, SwiftUI, and SwiftData, with Supabase Edge Functions behind the assistant. It's in active development and not on the App Store yet.
+<p align="center">
+  <a href="tiko/02-risparmio.webp"><img src="tiko/02-risparmio.webp" alt="Savings estimate after removing two subscriptions" width="32%"></a>
+  <a href="tiko/05-prezzi.webp"><img src="tiko/05-prezzi.webp" alt="Payment history and price changes" width="32%"></a>
+</p>
+</details>
+
+I used SwiftUI and SwiftData to keep the subscription list on the device. The optional AI assistant runs through Supabase Edge Functions. You can describe a subscription in your own words and review the details before saving.
+
+### [Tiko on the web ↗](https://hitiko.online/en/)
+
+I also built the website in English and Italian. Try flipping through the calendar or removing a service from the savings demo. Everything shown here uses sample data.
+
+[![Tiko website with a working iPhone demo and animated waves](tiko/website.jpg)](https://hitiko.online/en/)
 
 ## About me
 
-I'm Francesco, also known as **Kappaemme**. I study Computer Science at the University of Naples Federico II and build software and open-source tools from Italy. My current focus is Subtracker.
+I'm Francesco, also known as **Kappaemme**. I study Computer Science at the University of Naples Federico II and build software and open-source tools from Italy.
 
 ## Other projects
 
