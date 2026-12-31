@@ -9,11 +9,11 @@
   <a href="mailto:misterokappa12@gmail.com">Contact</a>
 </p>
 
-## Tiko for iPhone
+## [Tiko](https://www.kappaemme.dev/tiko/)
 
 I built **Tiko** to keep track of recurring costs. The water rises as payments go through, the calendar shows what renews next, and a savings simulator lets you try cutting a few services before you decide.
 
-**[Explore all five screens](https://www.kappaemme.dev/tiko/)** · [Try the interactive website](https://hitiko.online/en/) · [Sito in italiano](https://hitiko.online/)
+I built the iPhone app with SwiftUI and SwiftData. On [hitiko.online](https://hitiko.online/) you can flip through the same calendar and see how dropping a subscription changes your monthly total.
 
 <p align="center">
   <a href="tiko/01-abbonamenti.webp"><img src="tiko/01-abbonamenti.webp" alt="Monthly spending and upcoming payments" width="32%"></a>
@@ -30,13 +30,9 @@ I built **Tiko** to keep track of recurring costs. The water rises as payments g
 </p>
 </details>
 
-I used SwiftUI and SwiftData to keep the subscription list on the device. The optional AI assistant runs through Supabase Edge Functions. You can describe a subscription in your own words and review the details before saving.
+The subscription list stays on the device. With the optional AI assistant, you can describe a subscription in your own words and review the details before saving. The screenshots use sample data.
 
-### [Tiko on the web ↗](https://hitiko.online/en/)
-
-I also built the website in English and Italian. Try flipping through the calendar or removing a service from the savings demo. Everything shown here uses sample data.
-
-[![Tiko website with a working iPhone demo and animated waves](tiko/website.jpg)](https://hitiko.online/en/)
+[![The Tiko website and its interactive iPhone](tiko/website.jpg)](https://hitiko.online/)
 
 ## About me
 
